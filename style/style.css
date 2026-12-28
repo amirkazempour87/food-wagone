@@ -8,14 +8,16 @@
 }
 
 .container{
-    padding: 40px 175px;
+    padding-right:120px;
+    padding-left:120px;
 }
 
-nav{
+.nave{
+    padding-top: 20px;
+    padding-bottom: 20px;
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
     gap: 40px;
 }
 
@@ -75,40 +77,39 @@ nav{
 
 
 
-.wrapper{
-    padding-right:  220px;
-    padding-left: 190px;
+.boxox{
     background-image:url(../images/back1.png);
     width: 100%;
     height: 500px;
     display: flex;
-    justify-content: space-between;
+    flex-direction: row;
+    gap: 220px;
 }
 
-.wrapper .box-right{
+.boxox .box-right{
     display: flex;
     width: 320px;
     height: 320px;
     align-self: flex-end;
 }
 
-.wrapper .box-left{
+.boxox .box-left{
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
 
-.wrapper .box-left h1{
+.boxox .box-left h1{
     color: #fff;
     font-size: 60px;
 }
 
-.wrapper .box-left p{
+.boxox .box-left p{
     font-weight: 200;
 }
 
-.wrapper .box-left .find-box{
+.boxox .box-left .find-box{
     display: flex;
     flex-direction: column;
     justify-content: space-evenly;
