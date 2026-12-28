@@ -12,7 +12,11 @@
     padding-left:120px;
 }
 
-nav{
+nav.responsive{
+    display: none;
+}
+
+nav.desktop{
     width: 100%;
 }
 
