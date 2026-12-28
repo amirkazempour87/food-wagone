@@ -22,7 +22,7 @@ nav{
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: center;
+    justify-content: space-between;
 }
 
 .logo{
@@ -90,12 +90,10 @@ nav{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-
 }
 
 .boxox .box-right{
     display: flex;
-    width: 320px;
     height: 320px;
     align-self: flex-end;
 }
