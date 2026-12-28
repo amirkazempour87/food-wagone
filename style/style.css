@@ -193,3 +193,91 @@ nav{
     color: #fff;
     background-image: linear-gradient(45deg , #ff7a7a , #f65900);
 }
+
+
+.end{
+    width: 100%;
+}
+
+.end .food-box{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+
+.end .food-box .food-card{
+    
+    width: 330px;
+    height: 415px;
+    position: relative;
+}
+
+.end .food-box .food-card img{
+    width: 300px;
+    height: 301px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+.end .food-box .food-card .box-yellow{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFAE00;
+    width: 140px;
+    height: 85px;
+    position: absolute;
+    bottom: 114px;
+    border-top-right-radius: 32px;
+    border-bottom-left-radius: 10px;
+}
+
+.end .food-box .food-card .box-yellow .box-number{
+    width: 73px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 59px;
+    font-weight: bold;
+    color: #fff;
+}
+
+.end .food-box .food-card .box-yellow .box-dd{
+    width: 31px;
+    height: 58px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.end .food-box .food-card .box-yellow .box-dd .box-present{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.end .food-box .food-card .box-yellow .box-dd .box-off{
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.end .food-box .food-card h3 {
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.end .food-box .food-card h4 {
+    margin-top: 20px;
+    width: 172px;
+    height: 30px;
+    color: #F17228;
+    border-radius: 8px;
+    background-color:#f172285d ;
+    padding: 7px;
+}
